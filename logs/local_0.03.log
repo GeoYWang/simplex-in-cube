@@ -1,0 +1,9 @@
+facet 0 1 1 infeasible; rigorous max sg*E_pq <= 0.884017
+facet 0 1 -1 infeasible; rigorous max sg*E_pq <= 0.884017
+facet 1 2 1 infeasible; rigorous max sg*E_pq <= 0.884017
+facet 1 2 -1 infeasible; rigorous max sg*E_pq <= 0.884017
+facet 2 3 1 infeasible; rigorous max sg*E_pq <= 0.884017
+facet 2 3 -1 infeasible; rigorous max sg*E_pq <= 0.884017
+facet 3 4 1 infeasible; rigorous max sg*E_pq <= 0.884017
+facet 3 4 -1 infeasible; rigorous max sg*E_pq <= 0.884017
+R=0.03  min float tau=0.534799  min rigorous tau >= 0.534799

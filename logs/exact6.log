@@ -1,0 +1,7 @@
+n 6 active pairs 30
+0 2.5049e-30
+3 1.0369e-158
+W^2 quartic irreducible: True  fW irreducible: True
+exact UU^T = I mod f_W: True   zero row sums: True
+every row width equals W exactly: True ; W = 0.891168900630747758477776021395  s = sqrt2/W = 1.58691978745235493516670868419
+max coefficient denominators: 1029
